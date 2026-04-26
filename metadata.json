@@ -1,0 +1,8 @@
+{
+  "name": "ژیار - ئەی ئای کوردی",
+  "description": "ئەی ئایەک کە بە کوردی سۆرانی قسە دەکات و گوێ دەگرێت",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
